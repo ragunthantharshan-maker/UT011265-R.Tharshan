@@ -1,0 +1,14 @@
+Z:\R.Tharshan\Lab_activity.c#\Part11_class\obj\Debug\net8.0\Part11_class.GeneratedMSBuildEditorConfig.editorconfig
+Z:\R.Tharshan\Lab_activity.c#\Part11_class\obj\Debug\net8.0\Part11_class.AssemblyInfoInputs.cache
+Z:\R.Tharshan\Lab_activity.c#\Part11_class\obj\Debug\net8.0\Part11_class.AssemblyInfo.cs
+Z:\R.Tharshan\Lab_activity.c#\Part11_class\obj\Debug\net8.0\Part11_class.csproj.CoreCompileInputs.cache
+Z:\R.Tharshan\Lab_activity.c#\Part11_class\bin\Debug\net8.0\Part11_class.exe
+Z:\R.Tharshan\Lab_activity.c#\Part11_class\bin\Debug\net8.0\Part11_class.deps.json
+Z:\R.Tharshan\Lab_activity.c#\Part11_class\bin\Debug\net8.0\Part11_class.runtimeconfig.json
+Z:\R.Tharshan\Lab_activity.c#\Part11_class\bin\Debug\net8.0\Part11_class.dll
+Z:\R.Tharshan\Lab_activity.c#\Part11_class\bin\Debug\net8.0\Part11_class.pdb
+Z:\R.Tharshan\Lab_activity.c#\Part11_class\obj\Debug\net8.0\Part11_class.dll
+Z:\R.Tharshan\Lab_activity.c#\Part11_class\obj\Debug\net8.0\refint\Part11_class.dll
+Z:\R.Tharshan\Lab_activity.c#\Part11_class\obj\Debug\net8.0\Part11_class.pdb
+Z:\R.Tharshan\Lab_activity.c#\Part11_class\obj\Debug\net8.0\Part11_class.genruntimeconfig.cache
+Z:\R.Tharshan\Lab_activity.c#\Part11_class\obj\Debug\net8.0\ref\Part11_class.dll

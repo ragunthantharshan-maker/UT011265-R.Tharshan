@@ -1,0 +1,14 @@
+Z:\R.Tharshan\Lab_activity.c#\BankingApplication\bin\Debug\net8.0\BankingApplication.exe
+Z:\R.Tharshan\Lab_activity.c#\BankingApplication\bin\Debug\net8.0\BankingApplication.deps.json
+Z:\R.Tharshan\Lab_activity.c#\BankingApplication\bin\Debug\net8.0\BankingApplication.runtimeconfig.json
+Z:\R.Tharshan\Lab_activity.c#\BankingApplication\bin\Debug\net8.0\BankingApplication.dll
+Z:\R.Tharshan\Lab_activity.c#\BankingApplication\bin\Debug\net8.0\BankingApplication.pdb
+Z:\R.Tharshan\Lab_activity.c#\BankingApplication\obj\Debug\net8.0\BankingApplication.GeneratedMSBuildEditorConfig.editorconfig
+Z:\R.Tharshan\Lab_activity.c#\BankingApplication\obj\Debug\net8.0\BankingApplication.AssemblyInfoInputs.cache
+Z:\R.Tharshan\Lab_activity.c#\BankingApplication\obj\Debug\net8.0\BankingApplication.AssemblyInfo.cs
+Z:\R.Tharshan\Lab_activity.c#\BankingApplication\obj\Debug\net8.0\BankingApplication.csproj.CoreCompileInputs.cache
+Z:\R.Tharshan\Lab_activity.c#\BankingApplication\obj\Debug\net8.0\BankingApplication.dll
+Z:\R.Tharshan\Lab_activity.c#\BankingApplication\obj\Debug\net8.0\refint\BankingApplication.dll
+Z:\R.Tharshan\Lab_activity.c#\BankingApplication\obj\Debug\net8.0\BankingApplication.pdb
+Z:\R.Tharshan\Lab_activity.c#\BankingApplication\obj\Debug\net8.0\BankingApplication.genruntimeconfig.cache
+Z:\R.Tharshan\Lab_activity.c#\BankingApplication\obj\Debug\net8.0\ref\BankingApplication.dll
